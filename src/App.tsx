@@ -254,8 +254,8 @@ export default function App() {
       <div className="shrink-0 flex items-center justify-center px-4 py-2" style={{ background: '#0A0A0A', borderTop: '1px solid #262626' }}>
         <p className="text-xs" style={{ color: '#525252' }}>
           Want this tool for your brand?{' '}
-          <a href="mailto:info@agenticsis.top" className="font-medium" style={{ color: '#8b5cf6' }}>
-            info@agenticsis.top
+          <a href="mailto:info@agenticsis.ch" className="font-medium" style={{ color: '#8b5cf6' }}>
+            info@agenticsis.ch
           </a>
           {' '}&mdash; we build AI-powered tools for your business.
         </p>
