@@ -147,11 +147,11 @@ export function Sidebar({ tabs, activeId, onSelect, onAdd, onDelete, onRename, o
         <p className="text-[10px] leading-relaxed" style={{ color: '#525252' }}>
           Want this tool for your brand?{' '}
           <a
-            href="mailto:info@agenticsis.top"
+            href="mailto:info@agenticsis.ch"
             className="font-medium"
             style={{ color: '#8b5cf6' }}
           >
-            info@agenticsis.top
+            info@agenticsis.ch
           </a>
           {' '}— we build AI-powered tools for your business.
         </p>
